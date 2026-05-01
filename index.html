@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adon Joseph</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Instrument+Serif:ital@0;1&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <div class="logo">
+            <h1>adon.</h1>
+        </div>
+        <div class="nav">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+            </ul>
+        </div>
+        <div class="cta">
+            <a href="#connect">Connect</a>
+        </div>
+
+        <!-- Hamburger button (mobile only) -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- Mobile nav drawer -->
+        <nav class="mobile-nav" id="mobile-nav">
+            <a href="#home"     onclick="closeMenu()">Home</a>
+            <a href="#about"    onclick="closeMenu()">About</a>
+            <a href="#projects" onclick="closeMenu()">Projects</a>
+            <a href="#skills"   onclick="closeMenu()">Skills</a>
+            <a href="#connect"  onclick="closeMenu()">Connect</a>
+        </nav>
+    </div>
+
+    <section id="home">
+        <div class="hero">
+            <p id="hero-greeting"></p>
+            <h1 id="hero-name"><span id="hero-text"></span><span class="cursor">|</span></h1>
+        </div>
+        <div class="status">
+            <p class="head1">// STATUS:</p>
+            <p>WORKING ON SOL - MENTAL HEALTH APP</p>
+        </div>
+        <div class="scroll">
+            <p>SCROLL DOWN</p>
+            <p class="arrow"><img src="icons/arrow.svg" alt="Arrow" style="height: 20px;"></p>
+        </div>
+    </section>
+
+    <section id="about">
+        <h1>about</h1>
+        <p>First-year B.Tech Computer Science (Specialised in AI/ML) student at Karunya Institute of Technology and Science
+with a strong interest in software development, web technologies, and startups. Passionate about building real-world
+products, with hands-on experience in Python, full-stack development, and AI-based applications. Proven ability to 
+learn quickly, collaborate in teams, and turn ideas into working solutions through hackathons and independent projects.</p>
+        <div class="education">
+            <p class="head1">// EDUCATION:</p>
+            <p>KARUNYA INSTITUTE OF TECHNOLOGY AND SCIENCE - B.TECH COMPUTER SCIENCE AND ENGINEERING (SPECIALISATION IN AI/ML)</p>
+            <p><span style="color: #1e35ff;">CGPA:</span> 9.05</p>
+        </div>
+        <div class="buttons">
+            <a href="" class="download"><img src="icons/download.svg" alt="" style="height: 18px;"> Download Resume</a>
+            <a href="https://www.linkedin.com/in/adonjoseph" target="_blank" class="social"><img src="icons/linkedin.svg" alt="LinkedIn" style="height: 18px;"></a>
+            <a href="https://github.com/adonjoseph" target="_blank" class="social"><img src="icons/github.svg" alt="GitHub" style="height: 18px;"></a>
+            <a href="mailto:adonjoseph@karunya.edu.in" class="social"><img src="icons/mail.svg" alt="Email" style="height: 18px;"></a>
+            <a href="https://twitter.com/adonjoseph" target="_blank" class="social"><img src="icons/twitter.svg" alt="Twitter" style="height: 18px;"></a>
+        </div>
+        <div class="certifications">
+            <p class="head1">// CERTIFICATIONS:</p>
+            <div class="certificate-container">
+                <div class="certificate">
+                    <p class="head1">DATACAMP</p>
+                    <p class="certi-title">Introduction to Docker</p>
+                </div>
+                <div class="certificate">
+                    <p class="head1">DATACAMP</p>
+                    <p class="certi-title">Intermediate Python</p>
+                </div>
+                <div class="certificate">
+                    <p class="head1">DATACAMP</p>
+                    <p class="certi-title">Advanced<br>Git</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h1>projects</h1>
+        <p>I build software products focused on solving real-world problems across AI, web development, and system design.
+My work emphasizes fast execution, practical impact, and scalable thinking.</p>
+        <div class="project-list">
+            <div class="project">
+                <p class="head1">// PROJECT 1:</p>
+                <h3>FOMC Analysis RAG Tool</h3>
+                <p>- AI system that analyzes FOMC data and generates structured financial insights
+<br>- Built using Python and Ollama with a Retrieval-Augmented Generation (RAG) pipeline
+<br>- Simplifies complex reports, reducing time needed for manual analysis</p>
+                <div class="btn">
+                    <a href="">About the Project</a>
+                </div>
+            </div>
+            <div class="project">
+                <p class="head1">// PROJECT 2:</p>
+                <h3>Productivity + Journaling App</h3>
+                <p>- Developed a productivity tool combining journaling with daily tracking
+<br>- Structured data handling to improve consistency and user engagement
+<br>- Focused on clean UI and practical day-to-day usability</p>
+                <div class="btn">
+                    <a href="">About the Project</a>
+                </div>
+            </div>
+            <div class="project">
+                <p class="head1">// PROJECT 3:</p>
+                <h3>Discord Bot Hosting Platform</h3>
+                <p>- Created a VPS-based system to host and manage Discord bots reliably
+<br>- Configured Linux servers and deployment pipelines for uptime and control
+<br>- Gained hands-on experience in backend systems and server management</p>
+                <div class="btn">
+                    <a href="">About the Project</a>
+                </div>
+            </div>
+            <div class="project">
+                <p class="head1">// PROJECT 4:</p>
+                <h3>Beyond Menu – Digital Menu System</h3>
+                <p>- Built a digital menu platform to enhance restaurant ordering experience
+<br>- Designed a simple and accessible interface for real-world usability
+<br>- Focused on scalability for small business adoption</p>
+                <div class="btn">
+                    <a href="">About the Project</a>
+                </div>
+            </div>
+            <div class="project-ongoing">
+                <p class="head1" style="color: white;">// PROJECT 5:</p>
+                <h3>Sol – Mental Health App</h3>
+                <p>- Developing a mental health platform focused on journaling and guided support
+<br>- Working in a team of 3 on product design and core feature development
+<br>- Aims to provide scalable and accessible mental wellness solutions</p>
+                <div class="btn">
+                    <a href="">About the Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h1>skills</h1>
+        <p>A practical skill set focused on building real-world applications across software, web development,
+and AI systems. Experienced in using modern tools and technologies to design, develop, and deploy functional solutions.</p>
+
+        <div class="skill-group">
+            <p class="head1">// LANGUAGES:</p>
+            <div class="skill-grid">
+                <div class="skill-cell"><p class="skill-name">Python</p></div>
+                <div class="skill-cell"><p class="skill-name">C Programming</p></div>
+                <div class="skill-cell"><p class="skill-name">HTML</p></div>
+                <div class="skill-cell"><p class="skill-name">CSS</p></div>
+                <div class="skill-cell"><p class="skill-name">JavaScript</p></div>
+            </div>
+        </div>
+
+        <div class="skill-group">
+            <p class="head1">// TOOLS:</p>
+            <div class="skill-grid">
+                <div class="skill-cell"><p class="skill-name">Docker</p></div>
+                <div class="skill-cell"><p class="skill-name">Git</p></div>
+                <div class="skill-cell"><p class="skill-name">GitHub</p></div>
+                <div class="skill-cell"><p class="skill-name">Linux</p></div>
+            </div>
+        </div>
+
+        <div class="skill-group">
+            <p class="head1">// CONCEPTS:</p>
+            <div class="skill-grid">
+                <div class="skill-cell"><p class="skill-name">Full-Stack Dev</p></div>
+                <div class="skill-cell"><p class="skill-name">REST APIs</p></div>
+                <div class="skill-cell"><p class="skill-name">AI Applications</p></div>
+            </div>
+        </div>
+
+        <div class="skill-group">
+            <p class="head1">// OTHER:</p>
+            <div class="skill-grid">
+                <div class="skill-cell"><p class="skill-name">VPS Deployment</p></div>
+                <div class="skill-cell"><p class="skill-name">Basic DevOps</p></div>
+                <div class="skill-cell"><p class="skill-name">Prompt Engineering</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="connect">
+        <h1>connect</h1>
+        <p>I'm always open to building interesting things, collaborating on ideas, or discussing startups and tech. If you have something in mind, let's make it real.</p>
+
+        <div class="connect-container">
+            <div class="connect-card">
+                <p class="head1">// DIRECT:</p>
+                <h3>Start a Conversation</h3>
+                <p>Drop me a message and I'll get back quickly.</p>
+                <a href="mailto:adonjoseph@karunya.edu.in">Send Email →</a>
+            </div>
+            <div class="connect-card">
+                <p class="head1">// SOCIAL:</p>
+                <h3>Find Me Online</h3>
+                <p>Check my work, connect, or just say hi.</p>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/adonjoseph" target="_blank">LinkedIn</a>
+                    <a href="https://github.com/adonjoseph" target="_blank">GitHub</a>
+                    <a href="https://twitter.com/adonjoseph" target="_blank">Twitter</a>
+                </div>
+            </div>
+            <div class="connect-card">
+                <p class="head1">// BUILD WITH ME:</p>
+                <h3>Got an Idea?</h3>
+                <p>Let's collaborate and turn it into a product.</p>
+                <a href="mailto:adonjoseph@karunya.edu.in">Let's Build →</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <h2>adon.</h2>
+            <p>Building products. Learning fast. Thinking long-term.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#projects">Projects</a>
+                <a href="#connect">Connect</a>
+            </div>
+            <p class="copyright">© 2026 Adon Joseph. Built with intent.</p>
+        </div>
+    </footer>
+
+    <script>
+        // ── Hamburger ──────────────────────────────────────────
+        const hamburger = document.getElementById('hamburger');
+        const mobileNav = document.getElementById('mobile-nav');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('open');
+            mobileNav.classList.toggle('open');
+        });
+
+        function closeMenu() {
+            hamburger.classList.remove('open');
+            mobileNav.classList.remove('open');
+        }
+
+        document.addEventListener('click', (e) => {
+            if (!hamburger.contains(e.target) && !mobileNav.contains(e.target)) {
+                closeMenu();
+            }
+        });
+
+        // ── Typewriter ─────────────────────────────────────────
+        const greetingEl = document.getElementById('hero-greeting');
+        const textEl     = document.getElementById('hero-text');
+
+        const GREETING   = 'HELLO, I AM';
+        const WORDS      = ['ADON JOSEPH', 'DEVELOPER', 'BUILDER', 'AI ENTHUSIAST', 'ADON JOSEPH'];
+
+        const TYPE_SPEED   = 80;   // ms per char when typing
+        const DELETE_SPEED = 45;   // ms per char when deleting
+        const PAUSE_AFTER  = 1800; // ms pause after full word appears
+        const PAUSE_BEFORE = 300;  // ms pause before starting to delete
+
+        // Phase 1: type the greeting once
+        let gi = 0;
+        function typeGreeting() {
+            if (gi < GREETING.length) {
+                greetingEl.textContent += GREETING[gi++];
+                setTimeout(typeGreeting, TYPE_SPEED);
+            } else {
+                // Start the word cycle after a short pause
+                setTimeout(() => typeWord(0, 0), 500);
+            }
+        }
+
+        // Phase 2: cycle through WORDS
+        function typeWord(wordIndex, charIndex) {
+            const word = WORDS[wordIndex];
+
+            if (charIndex <= word.length) {
+                textEl.textContent = word.slice(0, charIndex);
+                setTimeout(() => typeWord(wordIndex, charIndex + 1), TYPE_SPEED);
+            } else {
+                // Word fully typed — pause, then delete (unless it's the last item)
+                const isLast = wordIndex === WORDS.length - 1;
+                if (isLast) return; // end on "ADON JOSEPH", cursor keeps blinking
+
+                setTimeout(() => deleteWord(wordIndex, word.length), PAUSE_AFTER);
+            }
+        }
+
+        function deleteWord(wordIndex, charIndex) {
+            if (charIndex >= 0) {
+                textEl.textContent = WORDS[wordIndex].slice(0, charIndex);
+                setTimeout(() => deleteWord(wordIndex, charIndex - 1), DELETE_SPEED);
+            } else {
+                // Deleted — short pause then type next word
+                setTimeout(() => typeWord(wordIndex + 1, 0), PAUSE_BEFORE);
+            }
+        }
+
+        // Kick off
+        typeGreeting();
+    </script>
+</body>
+</html>
